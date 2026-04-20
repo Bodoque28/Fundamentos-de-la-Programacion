@@ -1,0 +1,1 @@
+Console.Write("Guia de Laboratorio N°1: \n - Saludo");
